@@ -1,4 +1,4 @@
-# EAPH Cashflow & Expenditure Analysis System
+# A Cashflow & Expenditure Analysis System
 
 A comprehensive microservices-based platform for business expenditure tracking, cashflow analysis, and M-Pesa payment integration.
 
